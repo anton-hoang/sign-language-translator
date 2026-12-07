@@ -1,0 +1,20 @@
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary / duplicate Word reports
+~$*.docx
+Bao_Cao_3_Chuong_SignAI_Day_Du.docx
+Bao_Cao_Do_An_SignAI_25_30_Trang.docx
+Bao_Cao_He_Thong_SignAI.docx
+Bao_Cao_Do_An_AI_DH_Kien_Truc_Da_Nang.docx
